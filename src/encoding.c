@@ -91,6 +91,7 @@ void decipher(char **dst, char *src, size_t *length, cipher_type cipher)
 			}
 		}
 	}
+	break;
 	case HEX:
 		fprintf(stderr, "Unsupported cipher type\n");
 		break;
