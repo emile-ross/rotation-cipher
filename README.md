@@ -4,8 +4,9 @@ This project converts a string from encoded text over to human readable text.
 
 Supported platforms:
 
-Linux, FreeBSD, OpenBSD, Windows, Windows(WSL)
+Linux, FreeBSD, OpenBSD, *Windows, *Windows(WSL)
 
+*Windows does not support copying to the clipboard yet.
 
 ## building instructions 
 
@@ -14,8 +15,6 @@ Linux, FreeBSD, OpenBSD, Windows, Windows(WSL)
 dependencies: **git & make**
 
 Arch Linux: 
-
-(AUR package maybe one day)
 
 ``sudo pacman -S git base-devel``
 
@@ -31,11 +30,10 @@ openSUSE:
 ### Download & compile
 
 ```sh
-git clone https://github.com/emile-ross/rotation-cipher.git
+git clone https://github.com/emile-ross/rotation-cipher.git --depth=1 # depth is optional
 cd rotation-cipher/
 sudo make install
 ```
-
 
 ## configuring
 
