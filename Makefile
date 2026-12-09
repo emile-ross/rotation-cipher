@@ -1,7 +1,7 @@
 BIN_NAME := rot-solver
 
 CFLAGS := -O2 -Wpedantic -Wswitch-enum -Wall -Wextra -Wconversion -g -O3 -march=native
-src_files = arguments base64 ciphers compare config copying encoding file_handling main memory_safety menu strings take_input detect
+src_files = arguments base64 ciphers compare config copying encoding file_handling main memory_safety menu strings take_input detect windows_copy
 
 SRC_PATH := $(addprefix src/, $(src_files))
 SRCS := $(addsuffix .c, $(SRC_PATH))
